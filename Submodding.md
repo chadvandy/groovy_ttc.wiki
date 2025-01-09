@@ -1,6 +1,8 @@
 It's easy as Pi to make any custom units integrated with tabletop caps, or to make your own tweaks to vanilla units.
 
 ***
+# New Caps, or Tweak Existing
+The following will work for either entirely new caps for new units, or for setting up rebalances for caps added by TTC or another mod entirely.
 
 In your .pack, make a new file in `?.pack/script/ttc/?.lua`, where the first ? is your mod name and the second ? is the script file name (make it something unique!)
 
